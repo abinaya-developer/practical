@@ -1,0 +1,178 @@
+/* Basic page styling */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f5f7fa;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  background: #0077b6;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.task {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task h2 {
+  color: #0077b6;
+  border-bottom: 2px solid #0077b6;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.product-list {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: 160px;
+  text-align: center;
+}
+
+.product button {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.product button:hover {
+  background: #023e8a;
+}
+
+/* Cart */
+.cart, .wishlist {
+  margin-top: 15px;
+  background: #f1f1f1;
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+.cart ul, .wishlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart ul li, .wishlist ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Inputs and forms */
+input, button {
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  background: #0096c7;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0077b6;
+}
+
+/* Rating stars */
+.rating span {
+  font-size: 24px;
+  cursor: pointer;
+  color: #ccc;
+}
+
+.rating span.active {
+  color: gold;
+}
+
+/* Multi-step checkout */
+.step {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.step button {
+  margin-top: 10px;
+}
+
+/* Language toggle */
+.lang-btn {
+  margin: 5px;
+  background: #0077b6;
+  color: white;
+}
+
+.lang-btn:hover {
+  background: #023e8a;
+}
+
+/* Calendar styling */
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.calendar-day {
+  background: #e9ecef;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calendar-day.exam {
+  background: #ffb703;
+}
+
+.calendar-day.lecture {
+  background: #90e0ef;
+}
+
+.calendar-day.office {
+  background: #bde0fe;
+}
+
+.calendar-day:hover {
+  background: #0077b6;
+  color: white;
+}
+
+#event-details {
+  margin-top: 10px;
+  font-style: italic;
+  color: #333;
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 5px;
+}

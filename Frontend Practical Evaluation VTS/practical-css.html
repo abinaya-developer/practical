@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Practical Programs (1–10)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h2 {
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+      margin-top: 40px;
+    }
+
+    section {
+      padding: 20px;
+      border-bottom: 2px solid #ccc;
+    }
+
+    /* ====== 1. Responsive multi-column layout using CSS Grid ====== */
+    .grid-layout {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 10px;
+    }
+    .grid-layout .sidebar { grid-column: 1 / span 3; background: #dfe6e9; padding: 20px; }
+    .grid-layout .main { grid-column: 4 / span 6; background: #ffffff; padding: 20px; }
+    .grid-layout .extra { grid-column: 10 / span 3; background: #dfe6e9; padding: 20px; }
+
+    @media(max-width:900px){
+      .grid-layout { grid-template-columns: repeat(6, 1fr); }
+      .grid-layout > div { grid-column: 1 / -1; }
+    }
+
+    /* ====== 2. Complex layout using Flexbox ====== */
+    .flex-layout {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .flex-layout .box {
+      flex: 1 1 200px;
+      background: #ecf0f1;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* ====== 3. Smooth text fade-in animation ====== */
+    .fade-text {
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== 4. Styled Scrollbar ====== */
+    .scroll-box {
+      max-height: 100px;
+      overflow-y: scroll;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid #ccc;
+    }
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #f1f1f1; }
+    ::-webkit-scrollbar-thumb { background: #888; border-radius: 5px; }
+    ::-webkit-scrollbar-thumb:hover { background: #555; }
+
+    /* ====== 5. Parallax scrolling background ====== */
+    .parallax {
+      background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');
+      height: 250px;
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    /* ====== 6. Dropdown Menu with Animation ====== */
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f1f1f1;
+      min-width: 160px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      z-index: 1;
+      animation: drop 0.3s ease;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    @keyframes drop {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .dropdown-content a {
+      color: black;
+      padding: 8px 12px;
+      display: block;
+      text-decoration: none;
+    }
+    .dropdown-content a:hover { background: #ddd; }
+
+    /* ====== 7. Responsive Flexbox multi-column layout ====== */
+    .flex-columns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .flex-columns .col {
+      flex: 1 1 250px;
+      background: #dfe6e9;
+      padding: 20px;
+    }
+
+    /* ====== 8. Tooltip ====== */
+    .tooltip {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+    }
+    .tooltip .tooltip-text {
+      visibility: hidden;
+      width: 120px;
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 5px;
+      position: absolute;
+      bottom: 125%;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .tooltip:hover .tooltip-text {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    /* ====== 9. 3D hover effect ====== */
+    .card {
+      width: 200px;
+      height: 200px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.4s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 10px 0;
+    }
+    .card:hover {
+      transform: rotateY(15deg) rotateX(10deg);
+    }
+
+    /* ====== 10. Responsive Blog Layout Using CSS Grid ====== */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .post {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .post img {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center; background:#34495e; color:white; padding:15px 0;">CSS PRACTICAL PROGRAMS (1–10)</h1>
+
+  <!-- ====== Q1 ====== -->
+  <section>
+    <h2>1. Responsive Multi-Column Layout (CSS Grid)</h2>
+    <div class="grid-layout">
+      <div class="sidebar">Sidebar</div>
+      <div class="main">Main Content</div>
+      <div class="extra">Extra Content</div>
+    </div>
+  </section>
+
+  <!-- ====== Q2 ====== -->
+  <section>
+    <h2>2. Complex Flexbox Layout</h2>
+    <div class="flex-layout">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+      <div class="box">Box 4</div>
+    </div>
+  </section>
+
+  <!-- ====== Q3 ====== -->
+  <section>
+    <h2>3. Smooth Text Fade-In Animation</h2>
+    <h3 class="fade-text">Welcome to My Page ✨</h3>
+  </section>
+
+  <!-- ====== Q4 ====== -->
+  <section>
+    <h2>4. Styled Scrollbar</h2>
+    <div class="scroll-box">
+      <p>This box has a custom scrollbar style. Scroll down to see it!</p>
+      <p>Line 2</p><p>Line 3</p><p>Line 4</p><p>Line 5</p><p>Line 6</p><p>Line 7</p>
+    </div>
+  </section>
+
+  <!-- ====== Q5 ====== -->
+  <section>
+    <h2>5. Parallax Background Effect</h2>
+    <div class="parallax">Parallax Scrolling Section</div>
+  </section>
+
+  <!-- ====== Q6 ====== -->
+  <section>
+    <h2>6. Dropdown Menu with Animation</h2>
+    <div class="dropdown">
+      <button style="padding:10px 20px; background:#3498db; border:none; color:white; border-radius:5px;">Menu</button>
+      <div class="dropdown-content">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Q7 ====== -->
+  <section>
+    <h2>7. Responsive Flexbox Multi-Column Layout</h2>
+    <div class="flex-columns">
+      <div class="col">Column 1</div>
+      <div class="col">Column 2</div>
+      <div class="col">Column 3</div>
+    </div>
+  </section>
+
+  <!-- ====== Q8 ====== -->
+  <section>
+    <h2>8. Tooltip on Hover</h2>
+    <div class="tooltip">Hover me
+      <span class="tooltip-text">Tooltip text here</span>
+    </div>
+  </section>
+
+  <!-- ====== Q9 ====== -->
+  <section>
+    <h2>9. 3D Hover Effect on Card</h2>
+    <div class="card">Hover Me!</div>
+  </section>
+
+  <!-- ====== Q10 ====== -->
+  <section>
+    <h2>10. Responsive Blog Layout Using CSS Grid</h2>
+    <div class="blog-grid">
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="">
+        <h3>Post One</h3>
+        <p>Sample blog content.</p>
+      </div>
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=400" alt="">
+        <h3>Post Two</h3>
+        <p>Sample blog content.</p>
+      </div>
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1520975919354-6a6d9b2b5f4f?w=400" alt="">
+        <h3>Post Three</h3>
+        <p>Sample blog content.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

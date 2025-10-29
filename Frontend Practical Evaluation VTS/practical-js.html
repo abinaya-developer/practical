@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full E-Commerce Practical Tasks</title>
+  <link rel="stylesheet" href="js.css">
+</head>
+<body>
+  <h1>Full E-Commerce Practical Tasks</h1>
+
+  <!-- 1. Shopping Cart Functionality -->
+  <section id="task1" class="task">
+    <h2>1. Shopping Cart Functionality</h2>
+    <div id="products" class="product-list"></div>
+    <div id="cart" class="cart">
+      <h3>Shopping Cart</h3>
+      <ul id="cart-items"></ul>
+      <p>Total: ₹<span id="cart-total">0</span></p>
+    </div>
+  </section>
+
+  <!-- 2. Remove Items from Cart -->
+  <section id="task2" class="task">
+    <h2>2. Remove Items from Cart</h2>
+    <p>Click "Remove" to delete an item from the cart above.</p>
+  </section>
+
+  <!-- 3. Cart Total Calculation -->
+  <section id="task3" class="task">
+    <h2>3. Cart Total Calculation</h2>
+    <p>Total price updates automatically when you add, remove, or change quantity.</p>
+  </section>
+
+  <!-- 4. Product Filter by Price Range -->
+  <section id="task4" class="task">
+    <h2>4. Product Filter by Price Range</h2>
+    <label>Min Price: <input type="number" id="min-price" placeholder="0"></label>
+    <label>Max Price: <input type="number" id="max-price" placeholder="1000"></label>
+    <button id="filter-btn">Filter</button>
+    <div id="filtered-products" class="product-list"></div>
+  </section>
+
+  <!-- 5. Checkout Form Validation -->
+  <section id="task5" class="task">
+    <h2>5. Checkout Form Validation</h2>
+    <form id="checkout-form">
+      <input type="text" id="name" placeholder="Full Name" required><br>
+      <input type="email" id="email" placeholder="Email" required><br>
+      <input type="text" id="address" placeholder="Address" required><br>
+      <input type="text" id="card" placeholder="Credit Card Number" required><br>
+      <button type="submit">Checkout</button>
+    </form>
+    <p id="form-msg"></p>
+  </section>
+
+  <!-- 6. Apply Discount Code -->
+  <section id="task6" class="task">
+    <h2>6. Apply Discount Code</h2>
+    <input type="text" id="discount-code" placeholder="Enter Discount Code">
+    <button id="apply-discount">Apply</button>
+    <p id="discount-msg"></p>
+  </section>
+
+  <!-- 7. Product Rating System -->
+  <section id="task7" class="task">
+    <h2>7. Product Rating System</h2>
+    <div class="rating" data-product="1">
+      <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+    </div>
+    <p id="avg-rating">Average Rating: 0</p>
+  </section>
+
+  <!-- 8. Wishlist Functionality -->
+  <section id="task8" class="task">
+    <h2>8. Wishlist Functionality</h2>
+    <div id="wishlist-products" class="product-list"></div>
+    <div id="wishlist" class="wishlist">
+      <h3>My Wishlist</h3>
+      <ul id="wishlist-items"></ul>
+    </div>
+  </section>
+
+  <!-- 9. Multi-Step Checkout Process -->
+  <section id="task9" class="task">
+    <h2>9. Multi-Step Checkout Process</h2>
+    <div id="checkout-steps">
+      <div class="step" id="step1">
+        <h3>Step 1: Address</h3>
+        <input type="text" id="step-address" placeholder="Enter Address">
+        <button class="next">Next</button>
+      </div>
+      <div class="step" id="step2" style="display:none;">
+        <h3>Step 2: Payment</h3>
+        <input type="text" id="step-payment" placeholder="Card Number">
+        <button class="prev">Previous</button>
+        <button class="next">Next</button>
+      </div>
+      <div class="step" id="step3" style="display:none;">
+        <h3>Step 3: Review</h3>
+        <p id="review-summary"></p>
+        <button class="prev">Previous</button>
+        <button id="complete">Complete Order</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Order Summary Page -->
+  <section id="task10" class="task">
+    <h2>10. Order Summary Page</h2>
+    <div id="order-summary"></div>
+  </section>
+
+  <!-- 11. Language Toggle -->
+  <section id="task11" class="task">
+    <h2>11. Language Toggle for International Users</h2>
+    <button class="lang-btn" data-lang="en">English</button>
+    <button class="lang-btn" data-lang="es">Español</button>
+    <button class="lang-btn" data-lang="fr">Français</button>
+    <p id="lang-text">Hello! Welcome to our store.</p>
+  </section>
+
+  <!-- 12. Interactive Calendar -->
+  <section id="task12" class="task">
+    <h2>12. Interactive Calendar for Class Schedules</h2>
+    <div id="calendar"></div>
+    <div id="event-details"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
